@@ -1,0 +1,506 @@
+@import "tailwindcss";
+
+*{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: none;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+html{
+  font-size: 65%;
+}
+body::selection{
+  background-color: rgb(7, 212, 227);
+  color: black;
+}
+
+
+.bannar-area{
+  width: 100%;
+  background-image: url('./assets/banner-bg.png');
+  height: auto;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+}
+.containar{
+  display: flex;
+  justify-content: center;
+}
+.top_bar{
+  display: flex;
+  background: #2b2a29e3;
+  justify-content: space-around;
+  padding: 30px 0;
+  width: 70%;
+  border-bottom-left-radius:50px ;
+  border-bottom-right-radius:50px ;
+}
+
+.top_bar li a{
+  color: white;
+  font-weight: 800;
+  font-size: 18px;
+}
+.top_bar li a:hover{
+  color: aqua;
+  text-decoration: underline;
+}
+.logo{
+  display: block;
+  font-size: 50px;
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 800;
+  color: white;
+}
+.header-selection{
+  display: flex;
+  justify-content: left;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  margin-left: 20rem;
+  gap: 25px;
+}
+ .heading{
+  font-size: 40px;
+ }
+
+.menu-bar{
+  font-size: 30px;
+  color: black;
+  
+}
+
+.drubdaun{
+  display: none;
+}
+/* .drubdaun{
+  position: relative;
+display:none;
+}
+
+.fa-chevron-down:hover .drubdaun{
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background: #2b2a29;
+}
+.fa-chevron-down:hover .drubdaun .navbar {
+  display: block;
+  margin: 10px;
+}
+.fa-chevron-down:hover .drubdaun .navbar li {
+  width: 150px;
+  padding: 10px;
+} */
+
+#All{
+  font-size: 20px;
+  padding: 10px;
+  background: #2b2a29;
+  color: white;
+  border-radius: 10px;
+}
+.Category{
+  background: white;
+  color: #000;
+}
+.search-bar{
+  display: flex;
+}
+.search-bar input{
+  font-size: 20px;
+  background-color: white;
+  padding: 10px;
+  width: 40rem;
+  border-top-left-radius: 5px;
+   border-bottom-left-radius: 5px;
+}
+
+.btn{
+  background-color: goldenrod;
+  border-bottom-right-radius: 5px;
+  border-top-right-radius: 5px;
+
+}
+.fa-magnifying-glass{
+  background-color: goldenrod;
+  color: #000;
+  width: 40px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#lang1{
+  background-color: white;
+  color: black;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  outline: none;
+}
+.cart{
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  margin-left: 20px;
+}
+.cart a{
+  
+  display: flex;
+  color: rgb(5, 52, 182);
+}
+.cart p{
+  font-size: 14px;
+  margin-left: 5px;
+}
+.cart a:hover{
+  color: rgb(230, 7, 192);
+}
+.adds{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10rem;
+  margin-bottom: 10px;
+}
+.adds-area{
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  
+}
+.sell{
+  padding: 10px;
+  background: #2b2a29;
+  color: white;
+  font-size: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+section{
+  margin-top: 40px;
+}
+.main-area{
+ width: 100%;
+ height: 1000%;
+}
+.main-area h2{
+  font-weight: bold;
+  text-align: center;
+  font-size: 40px;
+}
+
+.conten-area{
+  padding: 5rem;
+  display: grid;
+  grid-template-columns: auto auto  auto auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.content-box{
+  padding: 10px;
+  width: 25rem;
+  background-color: rgb(188, 188, 188);
+  border-radius: 10px;
+}
+.content-box h3{
+  font-weight: bold;
+  text-align: center;
+  font-size: 20px;
+  margin-top: 10px;
+}
+.content-box p{
+  margin-left: 10px;
+  font-size: 19px;
+  margin-top: 10px;
+}
+.content-box p sub{
+  margin-left: 5px;
+  font-size: 14px;
+  margin-top: 10px;
+  text-decoration: line-through;
+  margin-bottom: 10px;
+}
+
+.content-box img{
+  margin-bottom: 20px;
+  margin-top: 20px;
+  width: 100%;
+  height: 26rem;
+  border-radius: 10px; 
+}
+
+.footer{
+  text-align: center;
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+.footer .buy{
+  background: goldenrod;
+  padding: 10px;
+  border-radius: 10px;
+}
+.footer .see{
+  padding: 10px;
+  border-radius: 10px;
+}
+.footer .buy a{
+  color:black;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 800;
+}
+.footer .see a{
+  background-color: white;
+  color:black;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 800;
+  border-radius: 10px;
+}
+
+
+.box{
+  display: flex;
+  justify-content: center;
+  height: 120px;
+  width: 100%;
+
+}
+.loding{
+  height: 100px;
+width: 100px;
+border: 10px solid rgb(255, 0, 132);
+border-top: 10px solid goldenrod;
+border-bottom: 10px solid goldenrod;
+border-radius: 50%;
+animation:spinanimation 3s ease-in infinite normal;
+animation-delay: 0;
+}
+
+@keyframes spinanimation{
+  0%{
+    transform: rotate(0deg);
+   }
+   100%{
+    transform: rotate(360deg);
+   }
+}
+
+
+footer{
+  width: 100%;
+  background-color: #2b2a29;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.logo1{
+  font-size: 50px;
+  text-align: center;
+  margin-top: 10px;
+  color: white;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+.email-area{
+width: 60%;
+display: flex;
+justify-content: space-around;
+margin: auto;
+}
+.email-area input[type="email"]{
+background: #2b2a29;
+font-size: 20px;
+padding: 10px;
+outline: none;
+box-shadow: 0 0 5px gray;
+}
+.email-area a{
+  font-size: 20px;
+ color: chocolate;
+ margin-top: 5px;
+}
+.email-area a:hover{
+  font-size: 20px;
+ color: white;
+}
+
+
+
+.ftbar{
+  display: flex;
+  text-align: center;
+  padding: 10px 0;
+  width: 70%;
+  margin: auto;
+  justify-content: space-around;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.ftbar li a{
+  color: white;
+  font-weight: 800;
+  font-size: 18px;
+}
+.ftbar li a:hover{
+  color: rgb(16, 195, 223);
+  text-decoration: underline;
+}
+.p{
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+@media screen and (max-width:1100px) {
+  html{
+    font-size: 60%;
+  }
+  .header-selection{
+    margin-bottom: 10px;
+    margin-left: 10rem;
+  }
+}
+@media screen and (max-width:992px) {
+  html{
+    font-size: 55%;
+  }
+  .header-selection{
+    margin-bottom: 10px;
+    margin-left: 5rem;
+    gap: 20px;
+  }
+  .conten-area{
+    padding: 5rem;
+    display: grid;
+    grid-template-columns: auto auto  auto ;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+
+}
+@media screen and (max-width:600px){
+  html{
+    font-size: 55%;
+  }
+  .header-selection{
+    margin-left: 10px;
+    gap: 8px;
+  }
+  .conten-area{
+    padding: 5rem;
+    display: grid;
+    grid-template-columns: auto auto ;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  h3 {
+    display: block;
+    font-size:.6em;
+}
+.content-box h3 {
+  font-size: 20px;
+}
+.ftbar li a{
+  font-size: 10px;
+}
+.p{
+  font-size: 8px;
+}
+.logo1{
+  font-size: 30px;
+}
+.email-area input[type="email"]{
+  font-size: 10px;
+  }
+  .email-area a{
+    font-size: 15px;
+  }
+  .email-area a:hover{
+    font-size: 15px;
+  }
+  #All{
+  display: none;
+  }
+  .search-bar input{
+    width: 20rem;
+  }
+  .top_bar li a{
+    font-size: 10px;
+  }
+  .cart a p{
+  display: none;
+}
+}
+@media screen and (max-width:379px){
+  html{
+    font-size: 50%;
+  }
+  .conten-area{
+    padding: 5rem;
+    display: grid;
+    grid-template-columns: auto ;
+    justify-content: center;
+    gap: 10px;
+  }
+  .content-box{
+    padding: 15px;
+    width: 30rem;
+    background-color: rgb(188, 188, 188);
+    border-radius: 10px;
+  }
+  .top_bar{
+    display: none;
+  }
+  .menu-bar{
+    font-size:20px;
+  }
+  #lang1{
+    padding: 5px;
+  }
+  .search-bar input {
+    width: 16rem;
+    padding: 5px;
+}
+.fa-magnifying-glass{
+  width: 30px;
+  font-size: 15px;
+}
+.cart{
+  font-size: 15px;
+  margin-left: 8px;
+}
+.cart p{
+display: none;
+}
+.main-area h2 {
+  text-align: center;
+  font-size: 25px;
+}
+.content-box h3 {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 10px;
+}
+.cart a p{
+  display: none;
+}
+}
+
+
+
